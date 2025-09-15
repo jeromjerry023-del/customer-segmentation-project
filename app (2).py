@@ -1,4 +1,4 @@
-# 🧩 Customer Segmentation App with Streamlit
+#  Customer Segmentation App with Streamlit
 import streamlit as st
 import pandas as pd
 import numpy as np
